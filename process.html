@@ -3,171 +3,103 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Process | 3D Bioprinting</title>
+  <title>3D Bioprinting | Process</title>
   <link rel="stylesheet" href="style.css" />
 </head>
-
 <body>
 
-  <header class="navbar">
-    <div class="container nav-inner">
-      <a class="logo" href="index.html">
-        <span class="logo-dot"></span>
-        BioPrintX
-      </a>
+<header>
+  <div class="container">
+    <h1>3D Bioprinting</h1>
+    <p>Process: pre-bioprinting → printing → post-bioprinting.</p>
 
-      <nav class="nav-links">
-        <a href="index.html">Home</a>
-        <a href="basics.html">Basics</a>
-        <a class="active" href="process.html">Process</a>
-        <a href="technology.html">Technology</a>
-        <a href="applications.html">Applications</a>
-        <a href="challenges.html">Challenges</a>
-        <a href="future.html">Future</a>
-        <a href="references.html">References</a>
-      </nav>
-
-      <button class="menu-btn" id="menuBtn">☰</button>
-    </div>
-
-    <div class="container mobile-menu" id="mobileMenu">
+    <nav>
       <a href="index.html">Home</a>
       <a href="basics.html">Basics</a>
-      <a href="process.html">Process</a>
+      <a class="active" href="process.html">Process</a>
       <a href="technology.html">Technology</a>
       <a href="applications.html">Applications</a>
       <a href="challenges.html">Challenges</a>
       <a href="future.html">Future</a>
       <a href="references.html">References</a>
+    </nav>
+  </div>
+</header>
+
+<main class="main">
+  <div class="container">
+
+    <div class="page-title">
+      <h2>Bioprinting Process (3 Main Stages)</h2>
+      <p>
+        The bioprinting workflow is usually divided into 3 stages.
+        Each stage is important for creating a stable tissue.
+      </p>
     </div>
-  </header>
 
-  <section class="page-header">
-    <div class="container page-header-grid">
+    <h3>Stage 1: Pre-Bioprinting</h3>
+    <p>
+      Pre-bioprinting means preparing a digital blueprint. This blueprint is used by the bioprinter.
+      The blueprint can be created using:
+    </p>
+    <ul>
+      <li>CT scan or MRI scan (for patient-specific printing)</li>
+      <li>CAD design (computer design tools)</li>
+    </ul>
 
-      <div class="reveal">
-        <div class="badge">🧩 Workflow</div>
-        <h1>Step-by-step Bioprinting Process</h1>
-        <p>
-          Bioprinting is not only “printing”. It is a full workflow that includes
-          design, printing, and tissue maturation.
-        </p>
-
-        <div class="hero-actions">
-          <a class="btn primary" href="technology.html">Next: Technology →</a>
-          <a class="btn ghost" href="basics.html">Back: Basics</a>
-        </div>
-      </div>
-
-      <div class="hero-media reveal">
-        <img
-          src="https://images.unsplash.com/photo-1581093458791-9f3c3900f7a3?auto=format&fit=crop&w=1400&q=80"
-          alt="Computer in lab"
-        />
-        <div class="caption">
-          Digital blueprint is created using CT/MRI or CAD design.
-        </div>
-      </div>
-
+    <div class="card">
+      <h4>What happens in this stage?</h4>
+      <ul>
+        <li>3D model is created</li>
+        <li>Bioink is prepared (cells + hydrogel)</li>
+        <li>Printer settings are selected</li>
+      </ul>
     </div>
-  </section>
 
-  <section class="section">
-    <div class="container">
+    <h3>Stage 2: Bioprinting (Actual Printing)</h3>
+    <p>
+      In this stage, the printer deposits bioink layer-by-layer. The printer follows the digital model.
+      The goal is to place cells in the correct position.
+    </p>
 
-      <div class="section-title reveal">
-        <h2>The 3 main stages</h2>
-        <p>These 3 stages are standard in almost all bioprinting systems.</p>
-      </div>
-
-      <div class="grid">
-        <div class="card reveal">
-          <div class="icon">🧠</div>
-          <h3>1) Pre-Bioprinting</h3>
-          <p>
-            A digital 3D model is created. Often based on CT or MRI scan of the patient.
-            The model is converted into printer instructions.
-          </p>
-        </div>
-
-        <div class="card reveal">
-          <div class="icon">🖨️</div>
-          <h3>2) Bioprinting</h3>
-          <p>
-            Bioink is deposited layer-by-layer. The printer places cells in controlled patterns
-            to form a tissue structure.
-          </p>
-        </div>
-
-        <div class="card reveal">
-          <div class="icon">🧬</div>
-          <h3>3) Post-Bioprinting</h3>
-          <p>
-            The printed tissue is kept inside a bioreactor so cells can grow, connect,
-            and become stable tissue.
-          </p>
-        </div>
-      </div>
-
-      <div class="callout reveal">
-        <strong>Important:</strong>
-        Post-bioprinting is where real tissue formation happens.
-        Printing only gives the initial shape.
-      </div>
-
+    <div class="card">
+      <h4>Important points</h4>
+      <ul>
+        <li>Printing must be done in sterile conditions</li>
+        <li>Temperature and pressure must be controlled</li>
+        <li>Cells should not be damaged during printing</li>
+      </ul>
     </div>
-  </section>
 
-  <section class="section">
-    <div class="container">
+    <h3>Stage 3: Post-Bioprinting (Maturation)</h3>
+    <p>
+      After printing, the structure is not fully functional. Cells need time to grow and connect.
+      The printed tissue is placed in a <strong>bioreactor</strong>.
+    </p>
 
-      <div class="section-title reveal">
-        <h2>What is a Bioreactor?</h2>
-        <p>A bioreactor is like an artificial “body environment”.</p>
-      </div>
-
-      <div class="split">
-        <img
-          class="reveal"
-          src="https://images.unsplash.com/photo-1582719478188-3c4b1a25c95f?auto=format&fit=crop&w=1400&q=80"
-          alt="Lab equipment"
-        />
-
-        <div class="box reveal">
-          <h3>Bioreactor functions</h3>
-          <p>
-            After printing, cells need the right conditions to survive and grow.
-            A bioreactor provides:
-          </p>
-          <ul>
-            <li>Temperature control (like human body)</li>
-            <li>Oxygen and nutrient flow</li>
-            <li>Mechanical pressure (for bone/cartilage)</li>
-            <li>Cell communication and maturation</li>
-          </ul>
-
-          <div class="callout">
-            <strong>Simple example:</strong>
-            Without nutrient flow, thick tissue will die inside because oxygen cannot reach.
-          </div>
-        </div>
-      </div>
-
+    <div class="card">
+      <h4>Role of bioreactor</h4>
+      <ul>
+        <li>Provides nutrients and oxygen</li>
+        <li>Maintains body-like temperature</li>
+        <li>Gives mechanical stimulation (important for bone/cartilage)</li>
+        <li>Helps cells become stable tissue</li>
+      </ul>
     </div>
-  </section>
 
-  <footer class="footer">
-    <div class="container footer-inner">
-      <div>© 2026 BioPrintX | Academic Website Project</div>
-      <div>
-        <a href="index.html">Home</a> •
-        <a href="technology.html">Technology</a> •
-        <a href="references.html">References</a>
-      </div>
+    <div class="note">
+      <strong>Important:</strong>
+      Many students think printing is the final step.
+      Actually, tissue maturation is the most important step.
     </div>
-  </footer>
 
-  <script src="script.js"></script>
+  </div>
+</main>
+
+<footer>
+  © 2026 | 3D Bioprinting Website | Academic Project
+</footer>
+
 </body>
 </html>
 
