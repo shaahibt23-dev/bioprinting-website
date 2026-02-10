@@ -18,11 +18,13 @@
 
       <nav class="nav-links">
         <a href="index.html">Home</a>
-        <a href="about.html">About</a>
+        <a href="basics.html">Basics</a>
+        <a href="process.html">Process</a>
         <a class="active" href="technology.html">Technology</a>
         <a href="applications.html">Applications</a>
         <a href="challenges.html">Challenges</a>
-        <a href="contact.html">Contact</a>
+        <a href="future.html">Future</a>
+        <a href="references.html">References</a>
       </nav>
 
       <button class="menu-btn" id="menuBtn">☰</button>
@@ -30,32 +32,43 @@
 
     <div class="container mobile-menu" id="mobileMenu">
       <a href="index.html">Home</a>
-      <a href="about.html">About</a>
+      <a href="basics.html">Basics</a>
+      <a href="process.html">Process</a>
       <a href="technology.html">Technology</a>
       <a href="applications.html">Applications</a>
       <a href="challenges.html">Challenges</a>
-      <a href="contact.html">Contact</a>
+      <a href="future.html">Future</a>
+      <a href="references.html">References</a>
     </div>
   </header>
 
-  <section class="hero">
-    <div class="container hero-grid">
+  <section class="page-header">
+    <div class="container page-header-grid">
+
       <div class="reveal">
-        <div class="badge">🖨️ Printing Methods</div>
+        <div class="badge">🖨️ Bioprinter Types</div>
         <h1>Bioprinting Technologies</h1>
         <p>
-          Different printing mechanisms exist, each with trade-offs in resolution,
-          cell survival, cost, and bioink compatibility.
+          There are different bioprinting technologies. Each one has advantages and limitations.
+          The choice depends on tissue type, bioink viscosity, and required resolution.
         </p>
+
+        <div class="hero-actions">
+          <a class="btn primary" href="applications.html">Next: Applications →</a>
+          <a class="btn ghost" href="process.html">Back: Process</a>
+        </div>
       </div>
 
-      <div class="hero-card reveal">
-        <h3>Quick takeaway</h3>
-        <p class="small">
-          No single technology is best — each is chosen based on tissue type, bioink,
-          and required precision.
-        </p>
+      <div class="hero-media reveal">
+        <img
+          src="https://images.unsplash.com/photo-1581092795360-7a1b8d4f4f63?auto=format&fit=crop&w=1400&q=80"
+          alt="Lab machine"
+        />
+        <div class="caption">
+          Bioprinters are advanced machines designed for sterile lab environments.
+        </div>
       </div>
+
     </div>
   </section>
 
@@ -63,8 +76,76 @@
     <div class="container">
 
       <div class="section-title reveal">
-        <h2>Technology Comparison</h2>
-        <p>Here’s a clear comparison of the most used bioprinting systems.</p>
+        <h2>Main technologies</h2>
+        <p>These are the most common methods used in research labs today.</p>
+      </div>
+
+      <div class="grid">
+        <div class="card reveal">
+          <div class="icon">🧴</div>
+          <h3>Extrusion-based</h3>
+          <p>
+            Bioink is pushed through a nozzle like toothpaste. It is the most common method
+            because it is affordable and works with thick bioinks.
+          </p>
+        </div>
+
+        <div class="card reveal">
+          <div class="icon">💦</div>
+          <h3>Inkjet-based</h3>
+          <p>
+            Drops of bioink are sprayed in a pattern. It is fast and accurate, but works only
+            with low-viscosity bioinks.
+          </p>
+        </div>
+
+        <div class="card reveal">
+          <div class="icon">🔦</div>
+          <h3>Laser-assisted</h3>
+          <p>
+            A laser transfers cells onto a surface without a nozzle. It has high resolution,
+            but it is expensive.
+          </p>
+        </div>
+      </div>
+
+      <div class="grid">
+        <div class="card reveal">
+          <div class="icon">💡</div>
+          <h3>SLA / DLP bioprinting</h3>
+          <p>
+            Light is used to cure bio-resin layer by layer. It produces smooth and detailed
+            structures, but UV light may damage cells.
+          </p>
+        </div>
+
+        <div class="card reveal">
+          <div class="icon">🧪</div>
+          <h3>Microfluidic printing</h3>
+          <p>
+            Uses controlled fluid channels to deposit cells. It is useful for vascular structures
+            but still mostly experimental.
+          </p>
+        </div>
+
+        <div class="card reveal">
+          <div class="icon">🧫</div>
+          <h3>Hybrid systems</h3>
+          <p>
+            Many modern bioprinters combine multiple methods to improve accuracy and cell survival.
+          </p>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container">
+
+      <div class="section-title reveal">
+        <h2>Technology comparison table</h2>
+        <p>This table makes your website look more technical and complete.</p>
       </div>
 
       <div class="table-wrap reveal">
@@ -72,44 +153,46 @@
           <thead>
             <tr>
               <th>Technology</th>
-              <th>How it Works</th>
+              <th>How it works</th>
               <th>Advantages</th>
               <th>Limitations</th>
             </tr>
           </thead>
           <tbody>
             <tr>
-              <td>Extrusion-Based</td>
-              <td>Bioink is pushed through a nozzle in continuous filaments</td>
-              <td>Affordable, works with thick bioinks</td>
-              <td>Lower resolution, nozzle stress can harm cells</td>
+              <td>Extrusion</td>
+              <td>Continuous filament from nozzle</td>
+              <td>Cheap, thick bioinks, common</td>
+              <td>Lower resolution, cell stress</td>
             </tr>
+
             <tr>
-              <td>Inkjet-Based</td>
-              <td>Bioink droplets are deposited in patterns</td>
-              <td>Fast, good precision, high throughput</td>
-              <td>Limited to low-viscosity bioinks</td>
+              <td>Inkjet</td>
+              <td>Droplets deposited in patterns</td>
+              <td>Fast, high precision</td>
+              <td>Thin bioinks only</td>
             </tr>
+
             <tr>
-              <td>Laser-Assisted</td>
-              <td>Laser transfers cells onto a substrate without a nozzle</td>
-              <td>Very high resolution, avoids clogging</td>
-              <td>Expensive and complex</td>
+              <td>Laser-assisted</td>
+              <td>Laser transfers cells (no nozzle)</td>
+              <td>High resolution, no clogging</td>
+              <td>Very expensive</td>
             </tr>
+
             <tr>
-              <td>Stereolithography (SLA)</td>
-              <td>Light cures bio-resin layer-by-layer</td>
-              <td>Excellent detail and smooth surfaces</td>
-              <td>Limited bioinks, UV can damage cells</td>
+              <td>SLA / DLP</td>
+              <td>Light cures bio-resin layer by layer</td>
+              <td>Very smooth, high detail</td>
+              <td>Limited bioinks, UV damage risk</td>
             </tr>
           </tbody>
         </table>
       </div>
 
-      <div class="highlight reveal">
-        <strong>Important:</strong>
-        Most labs currently use extrusion-based systems because they are cheaper
-        and compatible with many hydrogel bioinks.
+      <div class="callout reveal">
+        <strong>Most used today:</strong>
+        Extrusion-based bioprinting is most common because it supports many bioinks and is cheaper.
       </div>
 
     </div>
@@ -120,8 +203,8 @@
       <div>© 2026 BioPrintX | Academic Website Project</div>
       <div>
         <a href="index.html">Home</a> •
-        <a href="technology.html">Technology</a> •
-        <a href="contact.html">Contact</a>
+        <a href="applications.html">Applications</a> •
+        <a href="references.html">References</a>
       </div>
     </div>
   </footer>

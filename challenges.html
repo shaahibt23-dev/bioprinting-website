@@ -18,11 +18,13 @@
 
       <nav class="nav-links">
         <a href="index.html">Home</a>
-        <a href="about.html">About</a>
+        <a href="basics.html">Basics</a>
+        <a href="process.html">Process</a>
         <a href="technology.html">Technology</a>
         <a href="applications.html">Applications</a>
         <a class="active" href="challenges.html">Challenges</a>
-        <a href="contact.html">Contact</a>
+        <a href="future.html">Future</a>
+        <a href="references.html">References</a>
       </nav>
 
       <button class="menu-btn" id="menuBtn">☰</button>
@@ -30,31 +32,43 @@
 
     <div class="container mobile-menu" id="mobileMenu">
       <a href="index.html">Home</a>
-      <a href="about.html">About</a>
+      <a href="basics.html">Basics</a>
+      <a href="process.html">Process</a>
       <a href="technology.html">Technology</a>
       <a href="applications.html">Applications</a>
       <a href="challenges.html">Challenges</a>
-      <a href="contact.html">Contact</a>
+      <a href="future.html">Future</a>
+      <a href="references.html">References</a>
     </div>
   </header>
 
-  <section class="hero">
-    <div class="container hero-grid">
+  <section class="page-header">
+    <div class="container page-header-grid">
+
       <div class="reveal">
         <div class="badge">⚠️ Limitations</div>
-        <h1>Current Challenges</h1>
+        <h1>Challenges and Limitations</h1>
         <p>
-          The science is powerful, but real organ printing is still extremely hard.
-          These are the biggest technical and ethical barriers.
+          Bioprinting is powerful, but printing full organs is still very difficult.
+          Many problems are biological, mechanical, and ethical.
         </p>
+
+        <div class="hero-actions">
+          <a class="btn primary" href="future.html">Next: Future →</a>
+          <a class="btn ghost" href="applications.html">Back: Applications</a>
+        </div>
       </div>
 
-      <div class="hero-card reveal">
-        <h3>Hard truth</h3>
-        <p class="small">
-          The #1 blocker is vascularization — without blood vessels, thick tissues die.
-        </p>
+      <div class="hero-media reveal">
+        <img
+          src="https://images.unsplash.com/photo-1582719478195-3c4b1a25c95f?auto=format&fit=crop&w=1400&q=80"
+          alt="Lab microscope"
+        />
+        <div class="caption">
+          Biggest issue: vascular networks (blood vessels).
+        </div>
       </div>
+
     </div>
   </section>
 
@@ -62,8 +76,8 @@
     <div class="container">
 
       <div class="section-title reveal">
-        <h2>Major Barriers</h2>
-        <p>Why bioprinting is still not printing full organs in hospitals.</p>
+        <h2>Major technical problems</h2>
+        <p>These are the most important limitations today.</p>
       </div>
 
       <div class="grid">
@@ -71,49 +85,62 @@
           <div class="icon">🩸</div>
           <h3>Vascularization</h3>
           <p>
-            Without blood vessel networks, oxygen and nutrients cannot reach deep tissue layers.
+            Without blood vessels, thick tissues cannot survive because oxygen and nutrients
+            cannot reach inside layers.
           </p>
         </div>
 
         <div class="card reveal">
           <div class="icon">🧬</div>
-          <h3>Cell Viability</h3>
+          <h3>Cell survival</h3>
           <p>
-            Cells can die due to shear stress, UV exposure, or poor scaffold conditions.
+            During printing, cells face stress from pressure, temperature, and nozzle movement.
+            Some cells may die.
           </p>
         </div>
 
         <div class="card reveal">
           <div class="icon">🧫</div>
-          <h3>Bioink Development</h3>
+          <h3>Bioink limitations</h3>
           <p>
-            Bioinks must be printable, stable, biocompatible, and support tissue function.
+            Bioinks must be printable, safe, stable, and support cell growth.
+            It is hard to satisfy all requirements.
           </p>
         </div>
+      </div>
 
+      <div class="grid">
         <div class="card reveal">
           <div class="icon">🧪</div>
-          <h3>Maturation Time</h3>
+          <h3>Maturation time</h3>
           <p>
-            Even after printing, tissues require long maturation in bioreactors.
-          </p>
-        </div>
-
-        <div class="card reveal">
-          <div class="icon">⚖️</div>
-          <h3>Ethics & Regulation</h3>
-          <p>
-            Printed organs require strict approval, safety trials, and legal frameworks.
+            After printing, tissues require time in bioreactors to become functional.
+            This can take days to weeks.
           </p>
         </div>
 
         <div class="card reveal">
           <div class="icon">💰</div>
-          <h3>Cost & Complexity</h3>
+          <h3>Cost and complexity</h3>
           <p>
-            Advanced printers, sterile labs, and bio-materials are expensive.
+            Bioprinters, sterile labs, and biomaterials are expensive.
+            This makes it difficult for widespread use.
           </p>
         </div>
+
+        <div class="card reveal">
+          <div class="icon">⚖️</div>
+          <h3>Ethics and regulation</h3>
+          <p>
+            Printing human organs raises legal and ethical issues.
+            Strict safety testing is required before clinical use.
+          </p>
+        </div>
+      </div>
+
+      <div class="callout reveal">
+        <strong>Simple conclusion:</strong>
+        Bioprinting is already useful, but full organ printing needs more research.
       </div>
 
     </div>
@@ -124,8 +151,8 @@
       <div>© 2026 BioPrintX | Academic Website Project</div>
       <div>
         <a href="index.html">Home</a> •
-        <a href="technology.html">Technology</a> •
-        <a href="contact.html">Contact</a>
+        <a href="future.html">Future</a> •
+        <a href="references.html">References</a>
       </div>
     </div>
   </footer>

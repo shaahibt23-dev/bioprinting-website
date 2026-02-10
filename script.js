@@ -8,14 +8,13 @@ if (menuBtn) {
   });
 }
 
-// Close mobile menu after click
 document.querySelectorAll(".mobile-menu a").forEach(link => {
   link.addEventListener("click", () => {
     mobileMenu.classList.remove("active");
   });
 });
 
-// Reveal animation on scroll
+// Reveal animation
 const revealElements = document.querySelectorAll(".reveal");
 
 const revealOnScroll = () => {
@@ -23,9 +22,7 @@ const revealOnScroll = () => {
 
   revealElements.forEach(el => {
     const top = el.getBoundingClientRect().top;
-    if (top < trigger) {
-      el.classList.add("show");
-    }
+    if (top < trigger) el.classList.add("show");
   });
 };
 
